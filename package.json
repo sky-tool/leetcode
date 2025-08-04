@@ -1,0 +1,23 @@
+{
+  "name": "leetcode",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/twoSum.ts",
+    "dev:add": "ts-node src/addTwoNumbers.ts",
+    "test:001": "ts-node src/tests/001-twoSum.test.ts",
+    "test:002": "ts-node src/tests/002-addTwoNumbers.test.ts",
+    "test:003": "ts-node src/tests/003-lengthOfLongestSubstring.test.ts",
+    "start": "node dist/twoSum.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
